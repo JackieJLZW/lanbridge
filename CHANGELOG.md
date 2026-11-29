@@ -1,0 +1,33 @@
+# Changelog
+
+All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `lanbridge.com.cn`) are documented in this file.
+
+---
+
+## [4.0.2] (Build 162) — 2026-11-28
+
+### Added & Improved
+- **LanMate Browser Automation (`0.15.0`):** Upgraded structured page interaction (paired with Chrome/Edge extension `0.15.0` / compatible `0.14.15+`) for higher reliability on rich-text editors, complex multi-step web forms, and tab reuse.
+- **Administrator Elevation Support:** Added macOS administrator elevation support for approved privileged troubleshooting tasks and refined Windows elevation prompts and session boundaries.
+- **Web Remote Virtual Trackpad & Fullscreen:** Adapted virtual trackpad geometry and cursor behavior across fullscreen, browser zoom levels, and mobile orientation changes.
+- **Mobile Web Keepalive Stability:** Improved background audio/session keepalive handling when switching briefly away on mobile browsers.
+- **Visual Refresh:** Updated the sketch-style LanMate (`小兰`) assistant mark across desktop and web workspaces.
+
+---
+
+## [4.0.1] (Build 161) — 2026-11-27
+
+### Fixed
+- **macOS Nested Text Forwarding:** Fixed remote text input forwarding edge cases on macOS hosts.
+- **Touch Shortcuts Mutex:** Prevented conflicting modifier states when toggling mobile web touch shortcut bars.
+- **Windows Installer Lineage Guard:** Hardened process lineage checks against recycled Windows PIDs during upgrades.
+
+---
+
+## [4.0.0] (Build 160) — 2026-11-22
+
+### Highlights
+- **4.0 Desktop & Web Workspace Redesign:** Unified device search, quick reconnection from session history, and streamlined remote toolbar for screenshots, clipboard/file paste, and display quality controls.
+- **Mobile Browser Touch & Trackpad Modes:** Switch seamlessly between direct touch-to-click and precision virtual trackpad control from phone and tablet browsers, plus Safari Picture-in-Picture support.
+- **Dedicated WebRTC File Channel (`webrtc-file-v1`):** Up to 1 GiB single-file transfers in the web file manager with progress cancellation and manual resume upon reconnecting to the same host.
+- **Offer Help (`我来帮你`) Referral Flow:** Create short-lived remote assistance invitations from desktop or web; earn one calendar month of VIP the first time you connect to and view a newly invited user's screen.
