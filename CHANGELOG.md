@@ -4,6 +4,15 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.0.5] (Build 165) — 2026-11-30
+
+### Added & Fixed
+- **Unified Interactive Capture Remote Screen Editor:** Upgraded Capture Remote Screen across Windows, macOS, and web browsers—defaults to full-screen selection with custom crop, rectangle, arrow, pen, text, mosaic redaction, undo/redo, one-step clipboard copy, and PNG export.
+- **Mobile Web Touch & Fullscreen Polish:** Enhanced mobile touch editing with a fullscreen orientation-lock reminder.
+- **macOS ScreenCaptureKit Stability Fix:** Resolved ScreenCaptureKit timeout zombie streams and retry storms that could cause intermittent blank screens on macOS hosts.
+
+---
+
 ## [4.0.2] (Build 162) — 2026-11-28
 
 ### Added & Improved
