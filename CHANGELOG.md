@@ -4,6 +4,15 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.0.6] (Build 166) — 2026-12-01
+
+### Added & Improved
+- **Monthly Rolling LanMate AI Quotas:** Upgraded official LanMate model allowances from weekly to rolling monthly cycles—**480K input / 24K output tokens per month** on the permanent Free tier and **4.8M input / 240K output tokens per month** on VIP (smoothly migrated from existing weekly allowances).
+- **macOS LanMate Local Capability Parity:** Added a non-sandboxed standard-user command and process inspection/close bridge on macOS matching Windows diagnostic parity while preserving strict user click-approval boundaries.
+- **Hardened macOS H.264 Screen-Capture Pipeline:** Upgraded the macOS host hardware video encoding pipeline to prevent frame stalls and stutter under heavy CPU/GPU or emulator workloads.
+
+---
+
 ## [4.0.5] (Build 165) — 2026-11-30
 
 ### Added & Fixed
