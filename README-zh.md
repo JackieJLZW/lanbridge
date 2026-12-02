@@ -2,7 +2,7 @@
 
 [![中文官网](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%98%E7%BD%91-lanbridge.com.cn-4f46e5)](https://lanbridge.com.cn/)
 [![International](https://img.shields.io/badge/Global-lanbridge.cc-6d28d9)](https://lanbridge.cc/)
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.0.6%20(Build%20166)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.1.0%20(Build%20167)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
 [![被控系统](https://img.shields.io/badge/%E8%A2%AB%E6%8E%A7%E7%AB%AF-Windows%2010%2B%20x64%20%7C%20macOS%2014%2B%20Apple%20%E8%8A%AF%E7%89%87-0f766e)](https://lanbridge.com.cn/#download)
 [![控制方式](https://img.shields.io/badge/%E6%8E%A7%E5%88%B6%E7%AB%AF-%E6%A1%8C%E9%9D%A2%E5%AE%A2%E6%88%B7%E7%AB%AF%20%7C%20%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8-2563eb)](https://lanbridge.com.cn/web-remote.html)
 
@@ -14,9 +14,10 @@
 
 ---
 
-## 核心特性（v4.0.6）
+## 核心特性（v4.1.0）
 
-- **`v4.0.6` 最新升级（2026-12-01）：** 小兰官方模型额度全面升级为按月滚动周期（免费版提升至**每月 48 万输入 / 2.4 万输出 Token**，VIP 提升至**每月 480 万输入 / 24 万输出 Token**）；大幅强化 macOS 端小兰非沙盒普通用户命令与进程观测/关闭能力（对齐 Windows）；同步升级 macOS 被控端录屏硬件编码管线，显著降低高负载或后台模拟器场景下的卡顿与丢帧。
+- **`v4.1.0` 最新升级（2026-12-02）：** 新增跨平台远控网络 **QoS 优先调度与抗缓冲膨胀机制**（Windows 与 macOS 系统/Wi-Fi WMM/DSCP 流量优先级标记 + 丢包守护 WebRTC 带宽回收），在被控端大文件上传或控制端高带宽占用时优先保障画面流畅与低延迟操控；同步上线**免费账号一次性 3 天 VIP 试用与自动 2K 清晰度体验**（公网连接高分屏设备稳定后自动无缝升至 2K，桌面端与网页端同步生效）。
+- **`v4.0.6` 额度与 macOS 能力对齐：** 小兰官方模型额度全面升级为按月滚动周期（免费版**每月 48 万输入 / 2.4 万输出 Token**，VIP **每月 480 万输入 / 24 万输出 Token**）；补齐 macOS 端非沙盒普通用户命令与进程观测/关闭能力，升级 macOS 被控端录屏硬件编码管线。
 - **桌面端与网页端统一的「截取远端」交互式截图编辑器：** 远控画面一键截取默认框选全屏，支持自由裁切、矩形、箭头、画笔、文字、马赛克打码与撤销重做，确认即写入本机剪贴板并支持单独保存 PNG。
 - **控制端浏览器 10 秒免安装直连：** 出门忘带电脑或临时借用他人设备时，无需在主控端安装体积庞大的软件。打开 `https://lanbridge.com.cn/app/` 登录并验证授权，即可在电脑、iPad 或手机浏览器中远程控制家里的电脑或公司工位机（手机网页支持**直接点按**与**虚拟触控板**双模式切换，Safari 支持**画中画**悬浮看进度）。
 - **原生 WebRTC 低延迟直连 + 复杂网络自动中继：** 端到端加密协商，优先建立低延迟点对点直连；遇到校园网、对称型 NAT 或跨运营商弱网时自动无感切换加密中继节点，无需自建云服务器或配置路由器端口转发。

@@ -4,6 +4,14 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.1.0] (Build 167) — 2026-12-02
+
+### Added & Improved
+- **Cross-Platform Remote-Control Network QoS & Anti-Bufferbloat Recovery:** Added OS/Wi-Fi WMM/DSCP traffic prioritization and loss-guarded WebRTC bandwidth recovery across Windows and macOS, keeping remote sessions smooth and low-latency even while background uploads or downloads saturate the link.
+- **One-Time 3-Day VIP Trial & Automatic Live 2K Upgrade:** Eligible free accounts automatically unlock a one-time 3-day VIP trial and seamlessly step up to live 2K resolution once a public high-DPI session stabilizes (across both native desktop and web clients).
+
+---
+
 ## [4.0.6] (Build 166) — 2026-12-01
 
 ### Added & Improved
