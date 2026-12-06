@@ -4,6 +4,20 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.2.0] (Build 168) — 2026-12-05
+
+### Added
+- **AFK Watchman & Local Read-Only OCR Alerts:** Monitor Windows and macOS hosts for process exits, screen freezes, and on-device read-only OCR keywords (zero cloud AI token cost) with in-app and email alerts. Permanent Free accounts include 1 process-exit alert rule plus 540p eco watch and custom quick-tap controls; VIP unlocks up to 8 process rules, freeze detection, local OCR keyword scanning, and email alerts.
+- **Zero-Connection Peek & 2×2 Watch Wall (VIP):** Glance at up to 4 online Windows or macOS hosts on a single 2×2 Watch Wall without taking a remote-control session slot, with one-click zero-connection Peek and a 960px HD lightbox.
+- **Stealth PiP & One-Click Unattended Mode (VIP):** Switch remote windows into a translucent always-on-top mini window with Boss Key hide/restore, and combine persistent privacy black screen with input lock and Windows 1080p virtual display for unattended hosts.
+- **Post-Update What's New Cards:** Added visual release highlight cards after client upgrades.
+
+### Fixed
+- **Windows Chinese IME Composition:** Fixed remote Chinese IME candidate selection interruptions on Windows hosts.
+- **Non-H.264 Host Black Screens & Stability:** Fixed blank remote screens on hosts without hardware H.264 encoders and improved overall connection stability.
+
+---
+
 ## [4.1.0] (Build 167) — 2026-12-02
 
 ### Added & Improved
