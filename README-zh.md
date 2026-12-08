@@ -2,7 +2,7 @@
 
 [![中文官网](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%98%E7%BD%91-lanbridge.com.cn-4f46e5)](https://lanbridge.com.cn/)
 [![International](https://img.shields.io/badge/Global-lanbridge.cc-6d28d9)](https://lanbridge.cc/)
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.2.0%20(Build%20168)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.2.3%20(Build%20171)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
 [![被控系统](https://img.shields.io/badge/%E8%A2%AB%E6%8E%A7%E7%AB%AF-Windows%2010%2B%20x64%20%7C%20macOS%2014%2B%20Apple%20%E8%8A%AF%E7%89%87-0f766e)](https://lanbridge.com.cn/#download)
 [![控制方式](https://img.shields.io/badge/%E6%8E%A7%E5%88%B6%E7%AB%AF-%E6%A1%8C%E9%9D%A2%E5%AE%A2%E6%88%B7%E7%AB%AF%20%7C%20%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8-2563eb)](https://lanbridge.com.cn/web-remote.html)
 
@@ -14,7 +14,9 @@
 
 ---
 
-## 核心特性（v4.2.0）
+## 核心特性（v4.2.3）
+
+- **`v4.2.1–v4.2.3` 最新稳定性与交互打磨（2026-12-08）：** 修复 Windows 端断开远控或关闭子窗口时 WebView 销毁闪退问题，并通过内置静态资源内存缓存与布局同步合并显著提升 Windows 桌面端加载与交互流畅度；修复 Windows 微信输入法（WeType）输入与远控顶栏黑屏空白、macOS 正式版全局老板键与 Safari 嵌套输入异常；优化拥挤网络/大下载争抢带宽时的 WebRTC 抗抖动、手机网页输入法误弹密码填充，并升级桌面端全屏按钮为贴边自动收起、四边可拖拽吸附的悬浮手柄。
 
 - **`v4.2.0` 最新升级（2026-12-05）：** 推出**挂机看守与远程值守套件**——支持 Windows / macOS 进程退出监测、画面卡死检测与**本地只读 OCR 关键词盯盘（不耗模型额度）**、不占并发槽位的**零连接「瞄一眼」与最多 4 台在线设备的 `2×2` 多机监控墙**（含 960px 高清大图灯箱）、常驻隐屏锁键鼠与一键值守、异常邮件告警，以及远控窗口一键切换置顶半透明「隐身小窗」与老板键快速藏窗；新增版本更新图文弹窗，并修复 Windows 中文输入法选词中断与无硬件 H.264 主机远控黑屏问题。
 - **`v4.1.0` 网络 QoS 与 3 天 VIP 自动 2K 体验：** 跨平台远控网络 **QoS 优先调度与抗缓冲膨胀机制**（Windows 与 macOS 系统/Wi-Fi WMM/DSCP 流量优先级标记 + 丢包守护 WebRTC 带宽回收），在被控端大文件上传或控制端高带宽占用时优先保障流畅操控；免费账号首次公网连接高分屏设备稳定后自动解锁**一次性 3 天 VIP 2K 清晰度试用**（桌面端与网页端同步生效）。

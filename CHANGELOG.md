@@ -4,6 +4,31 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.2.3] (Build 171) — 2026-12-08
+
+### Fixed & Improved
+- **Windows BlazorWebView Teardown Crash Fix:** Fixed crashes on Windows when disconnecting remote sessions or closing secondary windows during WebView teardown.
+- **Windows Desktop WebView Performance & Responsiveness:** Significantly accelerated Windows desktop WebView loading and UI responsiveness via in-process static asset caching, coalesced layout synchronization, parallel environment startup, and hardened focus/dialog boundaries.
+
+---
+
+## [4.2.2] (Build 170) — 2026-12-08
+
+### Fixed & Improved
+- **Windows WeChat IME (WeType) & Remote Toolbar:** Fixed Windows desktop input issues with WeChat IME (WeType) and blank black remote toolbars.
+- **macOS Release Boss Key, Stealth PiP & Safari Input:** Fixed the macOS Release global Boss Key AOT initialization failure, Stealth PiP slider alignment, and Safari nested remote text input.
+- **Fullscreen Controls & Floating Dock:** Stabilized the web fullscreen floating dock layout and upgraded desktop fullscreen controls to edge-collapsing, four-edge draggable handles that avoid covering remote screen corners and title bars.
+
+---
+
+## [4.2.1] (Build 169) — 2026-12-08
+
+### Fixed & Improved
+- **Congested-Network WebRTC Smoothing:** Improved remote streaming smoothness under congested links and competing downloads by smoothing PLI recovery and eliminating duplicate macOS keyframes.
+- **Mobile Web IME & UI Polish:** Fixed mobile web system IME triggering password autofill prompts, excessive top spacing on the disconnected Connect page, and unwanted hover tooltips over the remote screen; unified the login language picker and shared Porcelain & Ink Watchman styles across desktop and web.
+
+---
+
 ## [4.2.0] (Build 168) — 2026-12-05
 
 ### Added
