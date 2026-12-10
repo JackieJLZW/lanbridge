@@ -4,6 +4,14 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.2.4] (Build 172) — 2026-12-09
+
+### Added & Improved
+- **Unified Notification Email System:** Improved the notification email mechanism with unified account settings to bind, verify, and manage a notification email address for billing receipts, Watchman alerts, and support message notifications.
+- **UI Refinements & Stability Fixes:** Refined cross-platform workspace/remote UI interactions and fixed known stability issues.
+
+---
+
 ## [4.2.3] (Build 171) — 2026-12-08
 
 ### Fixed & Improved
