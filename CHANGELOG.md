@@ -4,6 +4,29 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.2.8] (Build 176) — 2026-12-12
+
+### Fixed & Improved
+- **4K Direct-Connection Black Screen Fix:** Fixed 4K direct-connection black screens on public sessions.
+- **Constrained-Uplink Streaming Optimization:** Improved remote streaming smoothness and adaptive quality on constrained uplinks, along with general stability fixes.
+
+---
+
+## [4.2.7] (Build 175) — 2026-12-12
+
+### Added & Improved
+- **VIP 4K Internet Clarity:** Added a VIP 4K quality option (up to `3840px` at `30 FPS` on desktop and web controllers when host display supports it; LAN `1080p` supports `45 / 60 FPS`).
+- **Direct 2K HD Watchman Peek:** Upgraded zero-connection Watchman Peek to open high-definition views directly, alongside remote clarity, streaming smoothness, and web control responsiveness improvements.
+
+---
+
+## [4.2.5 – 4.2.6] (Builds 173–174) — 2026-12-11
+
+### Improved
+- **Connection & Control Polish:** Optimized remote connection speed, streaming smoothness, clipboard/settings workflows, and web/cross-platform privacy screen, picture-in-picture, and floating control experience.
+
+---
+
 ## [4.2.4] (Build 172) — 2026-12-09
 
 ### Added & Improved
