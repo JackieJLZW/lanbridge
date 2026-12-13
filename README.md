@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Website-lanbridge.cc-6d28d9)](https://lanbridge.cc/)
 [![Chinese Edition](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%98%E7%BD%91-%E5%85%B0%E6%A1%A5%E8%BF%9C%E6%8E%A7%20lanbridge.com.cn-4f46e5)](https://lanbridge.com.cn/)
-[![Latest Release](https://img.shields.io/badge/Release-v4.2.8%20(Build%20176)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v4.2.9%20(Build%20177)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
 [![Host OS](https://img.shields.io/badge/Host%20OS-Windows%2010%2B%20x64%20%7C%20macOS%2014%2B%20Apple%20Silicon-0f766e)](https://lanbridge.cc/)
 [![Controller](https://img.shields.io/badge/Controller-Desktop%20App%20%7C%20Web%20Browser-2563eb)](https://lanbridge.cc/international/production/browser-remote-desktop.html)
 
@@ -25,12 +25,12 @@
   - Real-time **remote system audio**, **watermarked privacy screen**, **1 process-exit alert + 540p eco watch**, 1 active controlled device at a time, and a rolling monthly **LanMate AI** starter allowance (`480K` input / `24K` output tokens per month)
 - **Approval-Gated AI Fix-It Helper (`LanMate`):** Remote access is only half the battle when an app crashes on launch, a Windows/macOS update stalls, or a disk fills up. LanMate inspects logs, processes, and storage **read-only first** (with macOS standard-user command & process inspection parity with Windows), explains its findings in plain language, and requires **explicit user approval** before running commands or changing settings—you can pause, stop, or take over manually at any moment.
 - **Windows Pre-Login Service & LAN Wake-on-LAN Relay:** Connect at the Windows sign-in screen after a reboot when the LanBridge system service and a persistent verification code are enabled. Wake a sleeping Wake-on-LAN host remotely via another online LanBridge device on the same local network signed in to your account.
-- **Unified Interactive Remote Screenshot Editor & Cross-Platform 4K Stability (`v4.0.5–v4.2.8`):** Capture Remote Screen across Windows, macOS, and web browsers with full-screen default selection, custom crop, rectangles, arrows, pen, text, mosaic redaction, undo/redo, one-step clipboard copy, and PNG export—paired with hardened macOS H.264 capture, congested-network WebRTC smoothing, Windows Chinese & WeChat IME (WeType) input fixes, edge-collapsing four-edge fullscreen handles, `v4.2.4` unified notification email settings, `v4.2.7` VIP **4K** internet streaming & direct **2K HD Peek**, and `v4.2.8` 4K direct-connection black-screen fix & constrained-uplink adaptive streaming optimizations.
+- **Unified Interactive Remote Screenshot Editor & Cross-Platform 4K Stability (`v4.0.5–v4.2.9`):** Capture Remote Screen across Windows, macOS, and web browsers with full-screen default selection, custom crop, rectangles, arrows, pen, text, mosaic redaction, undo/redo, one-step clipboard copy, and PNG export—paired with hardened macOS H.264 capture, congested-network WebRTC smoothing, Windows Chinese & WeChat IME (WeType) input fixes, edge-collapsing four-edge fullscreen handles, `v4.2.4` unified notification email settings, `v4.2.7–v4.2.9` VIP **4K** internet clarity & direct **2K HD Peek**, sharper input responsiveness, web HD/fullscreen stability, folder-transfer reliability, and Windows installer compatibility improvements.
 - **VIP Power Features (`$7.90/mo` or `$79/yr` tax-inclusive launch price):** Control **2 devices simultaneously**, stream up to **4K (3840px at 30 FPS)** over the internet on desktop and web (when host display supports it) and **1080p at 45/60 FPS** over LAN, unlock the full **4-host 2×2 Watch Wall + direct 2K HD Peek + local OCR + Stealth PiP + Unattended blackout**, **view-only Safari Picture-in-Picture**, local task recording, an on-demand **1080p headless Windows virtual display** when no physical monitor is plugged in, and `4.8M` input / `240K` output monthly AI tokens.
 
 ---
 
-## Downloads & Public Entry Points (`v4.2.8` · Build `176`)
+## Downloads & Public Entry Points (`v4.2.9` · Build `177`)
 
 | Edition / Component | Supported Environment | Official Link |
 | --- | --- | --- |
@@ -49,7 +49,7 @@
 
 ## How LanBridge Compares
 
-| Capability | LanBridge (`v4.2.8`) | TeamViewer / AnyDesk (Free) | Chrome Remote Desktop | Self-Hosted RustDesk |
+| Capability | LanBridge (`v4.2.9`) | TeamViewer / AnyDesk (Free) | Chrome Remote Desktop | Self-Hosted RustDesk |
 | --- | --- | --- | --- | --- |
 | **Windows 10+ x64 & Apple Silicon Mac Hosts** | Yes | Yes | Yes | Yes |
 | **Control From Any Browser Without Installing a Client** | Yes (Desktop & Mobile + VIP Safari PiP) | Paid tiers / limited web client | Yes (Google account bound) | Community web preview / native preferred |

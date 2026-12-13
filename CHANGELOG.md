@@ -4,6 +4,14 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.2.9] (Build 177) — 2026-12-13
+
+### Improved & Fixed
+- **4K Clarity & Input Responsiveness:** Further improved 4K remote image clarity and mouse/keyboard input responsiveness.
+- **Web HD, Fullscreen, Folder Transfer & Installer Reliability:** Enhanced web high-definition streaming stability, true fullscreen experience, folder transfer reliability, and Windows installer compatibility, along with general stability fixes.
+
+---
+
 ## [4.2.8] (Build 176) — 2026-12-12
 
 ### Fixed & Improved
