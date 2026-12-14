@@ -2,7 +2,7 @@
 
 [![中文官网](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%98%E7%BD%91-lanbridge.com.cn-4f46e5)](https://lanbridge.com.cn/)
 [![International](https://img.shields.io/badge/Global-lanbridge.cc-6d28d9)](https://lanbridge.cc/)
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.2.9%20(Build%20177)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.2.10%20(Build%20178)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
 [![被控系统](https://img.shields.io/badge/%E8%A2%AB%E6%8E%A7%E7%AB%AF-Windows%2010%2B%20x64%20%7C%20macOS%2014%2B%20Apple%20%E8%8A%AF%E7%89%87-0f766e)](https://lanbridge.com.cn/#download)
 [![控制方式](https://img.shields.io/badge/%E6%8E%A7%E5%88%B6%E7%AB%AF-%E6%A1%8C%E9%9D%A2%E5%AE%A2%E6%88%B7%E7%AB%AF%20%7C%20%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8-2563eb)](https://lanbridge.com.cn/web-remote.html)
 
@@ -14,9 +14,9 @@
 
 ---
 
-## 核心特性（v4.2.9）
+## 核心特性（v4.2.10）
 
-- **`v4.2.7–v4.2.9` 最新 4K 超清与跨端体验优化（2026-12-13）：** 新增会员公网 **4K（`3840px · 30 FPS`）** 超清画质档位（桌面端与网页控制端同步支持），升级挂机看守零连接「瞄一眼」为直出 **2K 高清大图** 查看；`v4.2.8–v4.2.9` 修复 4K 公网直连黑屏，进一步提升 4K 画面清晰度与键鼠跟手度，优化弱上传网络自适应清晰度、网页端高画质与真全屏体验、文件夹传输稳定性及 Windows 安装兼容性。
+- **`v4.2.7–v4.2.10` 最新 4K 超清与跨端体验优化（2026-12-14）：** 新增会员公网 **4K（`3840px · 30 FPS`）** 超清画质档位（桌面端与网页控制端同步支持），升级挂机看守零连接「瞄一眼」为直出 **2K 高清大图** 查看；`v4.2.8–v4.2.10` 大幅优化网页端公网 4K HEVC 与网络乱序流畅度，修复 4K 公网直连黑屏、macOS 全屏桌面及 Windows 虚拟机/无硬件编码环境远控黑屏，新增 macOS 首次装机权限引导与辅助功能授权提示，并同步提升键鼠跟手度、网页真全屏与文件夹传输稳定性。
 
 - **`v4.2.4` 统一通知邮箱机制（2026-12-09）：** 完善通知邮箱机制，支持在账号设置中统一绑定与管理通知邮箱，及时接收账单、挂机告警及消息提醒；同步优化界面体验并修复若干已知问题。
 

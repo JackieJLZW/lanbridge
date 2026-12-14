@@ -4,6 +4,15 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.2.10] (Build 178) — 2026-12-14
+
+### Improved & Fixed
+- **Web 4K HEVC Packet-Reordering Smoothness:** Significantly improved web 4K HEVC playback smoothness under public-network packet reordering.
+- **macOS Fullscreen Spaces & Windows VM Black-Screen Fixes:** Fixed remote black screens on macOS fullscreen Spaces as well as Windows VMs and hosts without hardware video encoders.
+- **macOS Upfront Permission & Accessibility Guidance:** Added clear first-run macOS permission guidance and Accessibility prompts, along with general stability fixes.
+
+---
+
 ## [4.2.9] (Build 177) — 2026-12-13
 
 ### Improved & Fixed
