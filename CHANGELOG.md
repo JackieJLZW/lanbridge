@@ -4,6 +4,25 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.5.2] (Build 182) — 2026-12-18
+
+### Improved & Fixed
+- **Static-Desktop Idle Efficiency:** Dramatically reduced idle bandwidth and CPU usage when controlling static desktops across Windows and macOS.
+- **Anti-Bufferbloat & Keyframe-Storm Resilience:** Strengthened WebRTC transport stability under competing high-throughput background downloads.
+- **Windows Remote-Preview Auto-Fit & True Color UI:** Fixed Windows remote-preview auto-fit across window resize, toolbar collapse, and multi-DPI display changes, and refreshed the desktop and web `4:4:4 True Color` toolbar button.
+
+---
+
+## [4.5.0 – 4.5.1] (Builds 180–181) — 2026-12-18
+
+### Added & Improved
+- **Lossless `4:4:4 True Color` & Public `1080p 60 FPS`:** Added static lossless `4:4:4 True Color` sharpening for razor-sharp code and UI text (Free includes a 3-minute preview per session; VIP unlocks always-on `4:4:4`), alongside public `1080p 60 FPS` streaming (with public `4K 30 FPS`) across both desktop and web controllers.
+- **Wireless Extended Display for Windows Hosts:** Turn an iPad or browser tab into a wireless second monitor for a Windows host with zero capture card or tablet app install (Free: LAN `1080p` 15-minute right-side extension; VIP: LAN/public `4K 30` / `1080p 60` unlimited with 4-edge position memory and safe layout restore).
+- **1→5 Zero-Install E2EE Spectator Links & Single-Window Privacy Isolation:** Share one encrypted host stream with up to 5 browser viewers without sign-in (`#k=` fragment key stays client-side), and isolate sharing/control to a single target application window so private chats and desktop notifications stay off-screen.
+- **Headless Cross-Machine P2P File Transfer Tiering & Gamepad Mapping:** Clarified headless file transfer tiers (Free: up to `100 MB` per file via relay; VIP: unthrottled LAN/P2P transfers with SHA-256 chunk verification, auto-resume, and `>1 GiB` browser streaming writes), added customizable transparent touch gamepads & Bluetooth controller mapping, expanded Watchman alerts to 5-channel image Webhooks, and boosted macOS host streaming smoothness (`v4.5.1`).
+
+---
+
 ## [4.2.10] (Build 178) — 2026-12-14
 
 ### Improved & Fixed
