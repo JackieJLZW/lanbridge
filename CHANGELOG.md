@@ -4,6 +4,21 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.5.4] (Build 184) — 2026-12-24
+
+### Improved & Fixed
+- **Remote Smoothness & Input Responsiveness:** Fixed remote-control stutter and input lag in certain scenarios across desktop and web controllers.
+- **Web Session & Saved Passcode Persistence:** Improved web login session persistence and saved device passcode handling, alongside general stability fixes.
+
+---
+
+## [4.5.3] (Build 183) — 2026-12-23
+
+### Improved & Fixed
+- **Streaming Stability & Audio Continuity:** Stabilized macOS and Windows `4:4:4 True Color` and idle throttling, improved LAN/Internet audio continuity, and hardened mobile/desktop web fullscreen and Safari zoom behavior.
+
+---
+
 ## [4.5.2] (Build 182) — 2026-12-18
 
 ### Improved & Fixed

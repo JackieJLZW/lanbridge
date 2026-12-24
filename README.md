@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Website-lanbridge.cc-6d28d9)](https://lanbridge.cc/)
 [![Chinese Edition](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%98%E7%BD%91-%E5%85%B0%E6%A1%A5%E8%BF%9C%E6%8E%A7%20lanbridge.com.cn-4f46e5)](https://lanbridge.com.cn/)
-[![Latest Release](https://img.shields.io/badge/Release-v4.5.2%20(Build%20182)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v4.5.4%20(Build%20184)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
 [![Host OS](https://img.shields.io/badge/Host%20OS-Windows%2010%2B%20x64%20%7C%20macOS%2014%2B%20Apple%20Silicon-0f766e)](https://lanbridge.cc/)
 [![Controller](https://img.shields.io/badge/Controller-Desktop%20App%20%7C%20Web%20Browser-2563eb)](https://lanbridge.cc/international/production/browser-remote-desktop.html)
 
@@ -16,8 +16,8 @@
 
 ## Why LanBridge?
 
-- **`v4.5.2` Efficiency, `4:4:4 True Color`, Wireless Extended Display & E2EE Spectator Links (`2026-12-18`):**
-  - **Transport & Static-Desktop Efficiency (`v4.5.2`):** Cuts idle CPU and bandwidth on static desktops, hardens anti-bufferbloat and keyframe-storm resilience under heavy background downloads, fixes Windows preview auto-fit across resize/toolbar collapse/multi-DPI switches, and refreshes the `4:4:4 True Color` button (`v4.5.1` also boosted macOS host smoothness).
+- **`v4.5.4` Smoothness, `4:4:4 True Color`, Wireless Extended Display & E2EE Spectator Links (`2026-12-24`):**
+  - **Streaming Smoothness & Web Session Persistence (`v4.5.3–v4.5.4`):** Fixes remote-control stutter and input lag in certain scenarios, improves web session persistence and saved device passcode handling, stabilizes macOS/Windows `4:4:4` and idle throttling, and improves LAN/Internet audio continuity alongside mobile/desktop web fullscreen polish.
   - **Lossless `4:4:4 True Color` & Public `1080p 60 FPS`:** Crisp subpixel RGB text sharpening (Free: 3 min/session preview; VIP: unlimited) alongside public `4K (30 FPS)` and `1080p 60 FPS` across desktop and web controllers.
   - **iPad / Browser Wireless Extended Display (Windows Hosts):** Turn a tablet or browser into a wireless second Windows screen without a capture card (Free: LAN `1080p` 15 min right-side; VIP: LAN/public unlimited with 4-edge memory).
   - **1→5 Zero-Install E2EE Spectator Links & Single-Window Isolation:** Stream once from the host to up to 5 browser viewers with client-side `#k=` keys, or isolate a single target app window so notifications and desktop apps stay hidden (Free: `2/mo` spectator & `3/mo` single-window previews; VIP: unlimited).
@@ -34,7 +34,7 @@
 
 ---
 
-## Downloads & Public Entry Points (`v4.5.2` · Build `182`)
+## Downloads & Public Entry Points (`v4.5.4` · Build `184`)
 
 | Edition / Component | Supported Environment | Official Link |
 | --- | --- | --- |
@@ -53,7 +53,7 @@
 
 ## How LanBridge Compares
 
-| Capability | LanBridge (`v4.5.2`) | TeamViewer / AnyDesk (Free) | Chrome Remote Desktop | Self-Hosted RustDesk |
+| Capability | LanBridge (`v4.5.4`) | TeamViewer / AnyDesk (Free) | Chrome Remote Desktop | Self-Hosted RustDesk |
 | --- | --- | --- | --- | --- |
 | **Windows 10+ x64 & Apple Silicon Mac Hosts** | Yes | Yes | Yes | Yes |
 | **Control From Any Browser Without Installing a Client** | Yes (Desktop & Mobile + VIP Safari PiP) | Paid tiers / limited web client | Yes (Google account bound) | Community web preview / native preferred |

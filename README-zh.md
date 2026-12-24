@@ -2,7 +2,7 @@
 
 [![中文官网](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E5%AE%98%E7%BD%91-lanbridge.com.cn-4f46e5)](https://lanbridge.com.cn/)
 [![International](https://img.shields.io/badge/Global-lanbridge.cc-6d28d9)](https://lanbridge.cc/)
-[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.5.2%20(Build%20182)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
+[![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v4.5.4%20(Build%20184)-1e293b)](https://github.com/JackieJLZW/lanbridge/releases/latest)
 [![被控系统](https://img.shields.io/badge/%E8%A2%AB%E6%8E%A7%E7%AB%AF-Windows%2010%2B%20x64%20%7C%20macOS%2014%2B%20Apple%20%E8%8A%AF%E7%89%87-0f766e)](https://lanbridge.com.cn/#download)
 [![控制方式](https://img.shields.io/badge/%E6%8E%A7%E5%88%B6%E7%AB%AF-%E6%A1%8C%E9%9D%A2%E5%AE%A2%E6%88%B7%E7%AB%AF%20%7C%20%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8-2563eb)](https://lanbridge.com.cn/web-remote.html)
 
@@ -14,10 +14,10 @@
 
 ---
 
-## 核心特性（v4.5.2）
+## 核心特性（v4.5.4）
 
-- **`v4.5.0–v4.5.2` 传输效率、`4:4:4` 臻彩、无线副屏与免装观摩（2026-12-18）：**
-  - **`v4.5.2`（Build 182）传输与细节优化：** 显著降低静止桌面下的空载带宽与 CPU 占用，强化后台大流量下载并行时的抗抖动与抗关键帧风暴能力，修复 Windows 端远控窗口缩放、收起顶栏与跨屏 DPI 切换时的画面自适应问题，并焕新桌面端与网页端「臻彩画质」按钮样式（`v4.5.1` 同步提升 Mac 被控端流畅度）。
+- **`v4.5.0–v4.5.4` 流畅度、`4:4:4` 臻彩、无线副屏与免装观摩（2026-12-24）：**
+  - **`v4.5.3–v4.5.4`（Builds 183–184）流畅度与网页端体验：** 修复部分场景下的远控画面卡顿与操作延迟问题，改进网页端登录状态保持与已存设备验证码体验，稳定 Win/Mac 臻彩画质与空载降频，优化局域网/公网音频连续性与手机/桌面网页全屏交互。
   - **静态无损 `4:4:4` 臻彩画质 & 公网 `1080p 60 FPS`：** 桌面端与网页端同步支持公网 `4K（30 FPS）` 与 `1080p 60 FPS`，静止自动补无损 RGB 帧消除小字彩边（免费版含每次 3 分钟体验，VIP 不限时常驻）。
   - **iPad / 浏览器无线扩展副屏（Windows 被控）：** 平板免装 App、不买采集卡即可变 Windows 第二块屏（免费版局域网 `1080p` 15 分钟右侧扩展；VIP 局域网/公网不限时四向记忆并自动还原排布）。
   - **1→5 免装 E2EE 观摩 & 单窗口纯净隔离：** 主机仅传 1 份加密流，最多 5 人点链接免登观看（`#k=` 密钥仅留本地浏览器），单窗口模式仅展示目标软件、聊天与桌面不入镜（免费版含观摩 2 次/月、单窗口 3 次/月体验；VIP 不限次）。
