@@ -4,6 +4,23 @@ All notable public releases of **LanBridge** (`lanbridge.cc` / `兰桥远控` `l
 
 ---
 
+## [4.6.4] (Build 190) — 2026-12-28
+
+### Added & Improved
+- **Weak-Network Recovery & macOS Keyframe Resilience:** Improved WebRTC weak-network recovery with damped H.264 bitrate ramp-back and macOS host VideoToolbox keyframe resilience under packet loss.
+- **Manual Switch-to-Relay Prompt Under Extreme UDP Loss:** Added an optional one-click Switch-to-Relay prompt during sustained extreme UDP packet loss, paired with refined relay bitrate guardrails.
+- **Web Multi-Device Tab Switching Fix:** Fixed an issue where multi-device tabs in the web controller could require multiple clicks to switch during periodic state updates.
+
+---
+
+## [4.6.0 – 4.6.3] (Builds 186–189) — 2026-12-26 – 2026-12-27
+
+### Added & Fixed
+- **Unified Web Workbench & Connection Triage:** Merged the web remote workbench for smoother multi-device navigation and added guided LanMate connection triage cards.
+- **Cross-Platform Input, Display & Mobile Web Fixes:** Restored macOS host remote click edge cases, fixed mobile web touch fullscreen layout, improved zero-path Windows display recovery, and clarified headless virtual-display prompts.
+
+---
+
 ## [4.5.4] (Build 184) — 2026-12-24
 
 ### Improved & Fixed
